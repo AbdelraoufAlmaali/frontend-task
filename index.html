@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<!-- ============================================
+     الصفحة الرئيسية (index.html)
+     ============================================ -->
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نُوى | </title>
+  <meta name="description" content="نُوى شريك متكامل للبرمجة والتسويق والتشغيل.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!-- ===== الهيدر (نفسه بكل الصفحات) ===== -->
+<header class="site-header">
+  <div class="container header-inner">
+
+    <a href="index.html" class="logo">
+      <span class="logo-mark">ن</span>
+      <span class="logo-text" data-ar="نُوى" data-en="NUWA">نُوى</span>
+    </a>
+
+    <nav class="nav" id="nav">
+      <!-- class="active" = الصفحة الحالية -->
+      <a href="index.html"    class="active" data-ar="الرئيسية"   data-en="Home">الرئيسية</a>
+      <a href="services.html"               data-ar="الخدمات"    data-en="Services">الخدمات</a>
+      <a href="about.html"                  data-ar="من نحن"     data-en="About">من نحن</a>
+      <a href="contact.html"                data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
+      <button class="lang-btn" id="langBtn" type="button">EN</button>
+    </nav>
+
+    <button class="burger" id="burger" type="button" aria-label="القائمة">
+      <span></span><span></span><span></span>
+    </button>
+
+  </div>
+</header>
+
+
+<!-- ===== الهيرو ===== -->
+<section class="hero">
+  <div class="container">
+
+    <p class="eyebrow" data-ar="شريك نمو متكامل" data-en="Integrated Growth Partner">شريك نمو متكامل</p>
+
+    <h1 class="hero-title"
+        data-ar="نبني الأنظمة التي تجعل عملك يتحرّك."
+        data-en="We build the systems that move your business.">
+      نبني الأنظمة التي تجعل عملك يتحرّك.
+    </h1>
+
+    <p class="hero-text"
+       data-ar="نساعد الشركات على تبسيط عملياتها، وبناء أدوات رقمية تخدم قراراتها اليومية، وتحويل الجهد المتفرّق إلى نظام واحد واضح."
+       data-en="We help companies simplify operations, build digital tools that serve daily decisions, and turn scattered effort into one clear system.">
+      نساعد الشركات على تبسيط عملياتها، وبناء أدوات رقمية تخدم قراراتها اليومية، وتحويل الجهد المتفرّق إلى نظام واحد واضح.
+    </p>
+
+    <div class="hero-actions">
+      <a href="services.html" class="btn btn-primary" data-ar="اكتشف خدماتنا" data-en="Our Services">اكتشف خدماتنا</a>
+      <a href="contact.html"  class="btn btn-ghost"   data-ar="تواصل معنا"    data-en="Contact Us">تواصل معنا</a>
+    </div>
+
+    <div class="hero-strip">
+      <span data-ar="برمجة"  data-en="Software">برمجة</span>
+      <span data-ar="بيانات" data-en="Data">بيانات</span>
+      <span data-ar="تسويق"  data-en="Marketing">تسويق</span>
+      <span data-ar="تصميم"  data-en="Design">تصميم</span>
+      <span data-ar="تشغيل"  data-en="Operations">تشغيل</span>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ===== لمحة عن الخدمات ===== -->
+<section class="section">
+  <div class="container">
+
+    <p class="eyebrow" data-ar="ليست خدمات منفصلة" data-en="Not Separate Services">ليست خدمات منفصلة</p>
+    <h2 class="section-title"
+        data-ar="نظام واحد يربط كل ما يحتاجه عملك."
+        data-en="One system connecting everything your business needs.">
+      نظام واحد يربط كل ما يحتاجه عملك.
+    </h2>
+
+    <div class="cards">
+      <article class="card reveal">
+        <span class="card-num">01</span>
+        <h3 data-ar="البرمجة والبيانات" data-en="Software + Data">البرمجة والبيانات</h3>
+        <p data-ar="مواقع، تطبيقات، لوحات تحكم، وأتمتة تقلّل العمل اليدوي."
+           data-en="Websites, applications, dashboards, and automation that cut manual work.">
+          مواقع، تطبيقات، لوحات تحكم، وأتمتة تقلّل العمل اليدوي.
+        </p>
+      </article>
+
+      <article class="card reveal">
+        <span class="card-num">02</span>
+        <h3 data-ar="التسويق والهوية" data-en="Marketing + Identity">التسويق والهوية</h3>
+        <p data-ar="استراتيجية ومحتوى وهوية بصرية تجعل العلامة مفهومة وموثوقة."
+           data-en="Strategy, content, and visual identity that make the brand clear and trusted.">
+          استراتيجية ومحتوى وهوية بصرية تجعل العلامة مفهومة وموثوقة.
+        </p>
+      </article>
+
+      <article class="card reveal">
+        <span class="card-num">03</span>
+        <h3 data-ar="التشغيل والمتابعة" data-en="Operations + Support">التشغيل والمتابعة</h3>
+        <p data-ar="متابعة وتحسين مستمر يحافظ على تجربة العميل ويوسّع العمل."
+           data-en="Continuous follow-up and improvement that protects experience and scales work.">
+          متابعة وتحسين مستمر يحافظ على تجربة العميل ويوسّع العمل.
+        </p>
+      </article>
+    </div>
+
+    <div class="center-link">
+      <a href="services.html" class="btn btn-ghost" data-ar="عرض كل الخدمات" data-en="View All Services">عرض كل الخدمات</a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ===== شريط دعوة ===== -->
+<section class="cta">
+  <div class="container">
+    <h2 class="cta-title"
+        data-ar="جاهزون نرفع مستوى عملك."
+        data-en="Ready to raise your standard.">
+      جاهزون نرفع مستوى عملك.
+    </h2>
+    <a href="contact.html" class="btn btn-primary" data-ar="ابدأ الآن" data-en="Start Now">ابدأ الآن</a>
+  </div>
+</section>
+
+
+<!-- ===== الفوتر (نفسه بكل الصفحات) ===== -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>
+      <p class="footer-logo">نُوى</p>
+      <p class="footer-tag" data-ar="برمجة · بيانات · تسويق · تصميم · تشغيل" data-en="Software · Data · Marketing · Design · Operations">برمجة · بيانات · تسويق · تصميم · تشغيل</p>
+    </div>
+    <nav class="footer-nav">
+      <a href="index.html"    data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+      <a href="services.html" data-ar="الخدمات"  data-en="Services">الخدمات</a>
+      <a href="about.html"    data-ar="من نحن"   data-en="About">من نحن</a>
+      <a href="contact.html"  data-ar="تواصل"    data-en="Contact">تواصل</a>
+    </nav>
+  </div>
+  <p class="copy">© 2026 نُوى</p>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>

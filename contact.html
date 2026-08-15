@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<!-- ============================================
+     صفحة التواصل (contact.html)
+     ============================================ -->
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>تواصل معنا | نُوى</title>
+  <meta name="description" content="تواصل مع فريق نُوى.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!-- ===== الهيدر ===== -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">ن</span>
+      <span class="logo-text" data-ar="نُوى" data-en="NUWA">نُوى</span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="index.html"                 data-ar="الرئيسية"   data-en="Home">الرئيسية</a>
+      <a href="services.html"              data-ar="الخدمات"    data-en="Services">الخدمات</a>
+      <a href="about.html"                 data-ar="من نحن"     data-en="About">من نحن</a>
+      <a href="contact.html" class="active" data-ar="تواصل معنا" data-en="Contact">تواصل معنا</a>
+      <button class="lang-btn" id="langBtn" type="button">EN</button>
+    </nav>
+    <button class="burger" id="burger" type="button" aria-label="القائمة">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+
+<!-- ===== عنوان الصفحة ===== -->
+<section class="page-head">
+  <div class="container">
+    <p class="eyebrow" data-ar="نحن هنا" data-en="We're Here">نحن هنا</p>
+    <h1 class="page-title" data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</h1>
+    <p class="page-sub"
+       data-ar="احكيلنا عن مشروعك، ونرجع لك خلال يوم عمل."
+       data-en="Tell us about your project, and we'll get back to you within one business day.">
+      احكيلنا عن مشروعك، ونرجع لك خلال يوم عمل.
+    </p>
+  </div>
+</section>
+
+
+<!-- ===== معلومات التواصل + النموذج ===== -->
+<section class="section">
+  <div class="container contact-grid">
+
+    <!-- معلومات التواصل -->
+    <aside class="contact-info">
+      <div class="info-item">
+        <h4 data-ar="الهاتف" data-en="Phone">الهاتف</h4>
+        <p class="ltr">+962 7 9966 2888</p>
+      </div>
+      <div class="info-item">
+        <h4 data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</h4>
+        <p class="ltr">info@nuwa.jo</p>
+      </div>
+      <div class="info-item">
+        <h4 data-ar="الموقع" data-en="Location">الموقع</h4>
+        <p data-ar="عمّان، الأردن" data-en="Amman, Jordan">عمّان، الأردن</p>
+      </div>
+      <div class="info-item">
+        <h4 data-ar="ساعات العمل" data-en="Working Hours">ساعات العمل</h4>
+        <p data-ar="الأحد – الخميس، 9 ص – 5 م" data-en="Sunday – Thursday, 9am – 5pm">الأحد – الخميس، 9 ص – 5 م</p>
+      </div>
+    </aside>
+
+    <!-- النموذج -->
+    <form class="form" id="contactForm" novalidate>
+      <div class="field">
+        <label for="name" data-ar="الاسم" data-en="Name">الاسم</label>
+        <input type="text" id="name" name="name" required>
+        <small class="error" id="errName"></small>
+      </div>
+
+      <div class="field">
+        <label for="email" data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</label>
+        <input type="email" id="email" name="email" required>
+        <small class="error" id="errEmail"></small>
+      </div>
+
+      <div class="field field-full">
+        <label for="msg" data-ar="رسالتك" data-en="Your message">رسالتك</label>
+        <textarea id="msg" name="msg" rows="5" required></textarea>
+        <small class="error" id="errMsg"></small>
+      </div>
+
+      <button type="submit" class="btn btn-primary" data-ar="أرسل الرسالة" data-en="Send Message">أرسل الرسالة</button>
+      <p class="form-ok" id="formOk" hidden data-ar="تم الإرسال. سنتواصل معك قريباً." data-en="Sent. We'll be in touch soon.">تم الإرسال. سنتواصل معك قريباً.</p>
+    </form>
+
+  </div>
+</section>
+
+
+<!-- ===== الفوتر ===== -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div>
+      <p class="footer-logo">نُوى</p>
+      <p class="footer-tag" data-ar="برمجة · بيانات · تسويق · تصميم · تشغيل" data-en="Software · Data · Marketing · Design · Operations">برمجة · بيانات · تسويق · تصميم · تشغيل</p>
+    </div>
+    <nav class="footer-nav">
+      <a href="index.html"    data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+      <a href="services.html" data-ar="الخدمات"  data-en="Services">الخدمات</a>
+      <a href="about.html"    data-ar="من نحن"   data-en="About">من نحن</a>
+      <a href="contact.html"  data-ar="تواصل"    data-en="Contact">تواصل</a>
+    </nav>
+  </div>
+  <p class="copy">© 2026 نُوى</p>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
